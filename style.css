@@ -1,0 +1,230 @@
+/* ---------- Basic reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Main area ---------- */
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* ---------- Summary cards (Grid) ---------- */
+#summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.income-card p {
+  color: green;
+}
+
+.expense-card p {
+  color: red;
+}
+
+/* ---------- Form and history (Flexbox) ---------- */
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+.box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  flex: 1;
+}
+
+.box h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+/* ---------- Form ---------- */
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+  min-height: 18px;
+}
+
+button {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#add-btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #1a252f;
+}
+
+/* ---------- Transaction list ---------- */
+#transaction-list {
+  list-style: none;
+}
+
+#transaction-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #fafafa;
+  border-radius: 4px;
+  border-left: 5px solid gray;
+}
+
+#transaction-list li.income {
+  border-left-color: green;
+}
+
+#transaction-list li.expense {
+  border-left-color: red;
+}
+
+.details small {
+  color: #777;
+}
+
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.amount-income {
+  color: green;
+  font-weight: bold;
+}
+
+.amount-expense {
+  color: red;
+  font-weight: bold;
+}
+
+.delete-btn {
+  background-color: red;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
+
+.empty-message {
+  color: #777;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #777;
+  font-size: 14px;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  .content {
+    flex-direction: column;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  #summary {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+}
